@@ -1,0 +1,19 @@
+POST http://0.0.0.0:8000/apps/chat_agent/users/u_123/sessions/s_123
+Content-Type: application/json
+
+###
+
+POST http://0.0.0.0:8000/run
+Content-Type: application/json
+
+{
+  "app_name": "chat_agent",
+  "user_id": "u_123",
+  "session_id": "s_123",
+  "new_message": {
+    "role": "user",
+    "parts": [{
+      "text": "Hello"
+    }]
+  }
+}
